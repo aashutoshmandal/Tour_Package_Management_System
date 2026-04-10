@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"name": "TourBookingSystem",
+			"path": "TourBookingSystem"
+		}
+	],
+	"settings": {
+		"java.configuration.updateBuildConfiguration": "automatic",
+		"java.server.launchMode": "Standard"
+	}
+}

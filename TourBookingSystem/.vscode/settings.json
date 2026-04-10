@@ -1,0 +1,24 @@
+{
+    "java.jdt.ls.java.home": "C:\\Program Files\\Java\\jdk-21",
+    "java.project.sourcePaths": ["src/main/java"],
+    "java.project.outputPath": "target/classes",
+    "java.debug.settings.vmArgs": "--enable-native-access=javafx.graphics --enable-native-access=ALL-UNNAMED -Dorg.slf4j.simpleLogger.defaultLogLevel=off",
+    "java.compile.nullAnalysis.mode": "disabled",
+    "maven.terminal.customEnv": [
+        {
+            "environmentVariable": "MAVEN_OPTS",
+            "value": "--enable-native-access=javafx.graphics --enable-native-access=ALL-UNNAMED -Dorg.slf4j.simpleLogger.defaultLogLevel=warn"
+        }
+    ],
+    "maven.executable.options": "-q",
+    "editor.formatOnSave": true,
+    "files.associations": {
+        "*.properties": "properties",
+        "*.sql": "sql"
+    },
+    "code-runner.executorMap": {
+        "java": "cd $dir && mvn clean javafx:run"
+    },
+    "code-runner.ignoreSelection": true,
+    "code-runner.runInTerminal": true
+}
